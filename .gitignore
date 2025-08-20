@@ -9,3 +9,4 @@
 /back/.env
 /back/Dockerfile
 /back/docker-compose.yml
+/.idea/
